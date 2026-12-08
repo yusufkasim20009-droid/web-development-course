@@ -4,11 +4,88 @@
         <meta charset="UTF-8">
         <title>My Pet Page</title>
         <style>
-           
+           body{
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+            min-height: 1800px;
+           }
+           h1,h2{
+            color:darkorange;
+           }
+           .top-bar{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: darkorange;
+            color: white;
+            padding: 14px 20px;
+            
+              }
+              .list-item{
+                background-color: white;
+                padding: 10px 20px;
+                margin: 5px 0;
+                border: 4px solid darkorange;
+              }
+              .special-note{
+                position: relative;
+                left: 30px;
+                background-color: gold;
+                padding: 10px 20px;
+                
+              }
+              .badge{
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                background-color: forestgreen;
+                color: white;
+                padding: 5px 10px;
+
+              }
+              .section-label{
+                position: sticky;
+                top: 55px;
+                background-color: darkorange;
+                color: white;
+                padding: 10px 20px;
+                margin: 10px 0 8px;
+              }
+
            
         </style>
     </head>
     <body>
+        <div class="top-bar">My Pet Page - Buddy the labrador</div>
+        <h1>Meet Buddy</h1>
+
+        <h2>Static</h2>
+        <div class="list-item">Breed: Labrador</div>
+        <div class="list-item">Age: 2 years</div>
+
+        <h2>Relative</h2>
+        <p>This note shifts right from its normal position.</p>
+        <div class="special-note">Pet of the month</div>
+
+        <h2>Absolute</h2>
+        <p>The badge is pinned at the corner of the page.</p>
+        <div class="pet-card">
+            <p>Buddy the Labrador 2years old</p>
+            <div class="badge">Adopted</div>
+        </div>
+        <h2>Sticky</h2>
+        <p>Scroll down - the label locks at the top</p>
+        <div class="section-label">More pets available</div>
+        <div class="list-item">Luna: poodle 1 year old</div>
+        <div class="list-item">Max: german shepherd 3 years old</div>
+        <div class="list-item">Daisy: beagle 2 years old</div>
+        <div class="list-item">Rocky: golden retriever 4 years old</div>
+        <div class="list-item">Bella: chihuahua 1 year old</div>
+        <div class="list-item">Coco: dachshund 2 years old</div>
+        <div class="list-item">Lucy: husky 3 years old</div>
         
+
     </body>
 </html>
